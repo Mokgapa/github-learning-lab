@@ -1,0 +1,9 @@
+GitHub Upload Practice
+
+Name: Khomotso
+Project: GitHub Learning Lab
+
+I am learning how to upload files
+and commit changes using GitHub.
+
+This is my first uploaded local file.
